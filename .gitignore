@@ -2,4 +2,5 @@ zip.cmd
 **/flutter_export_environment.sh
 _temp/
 styled_text.code-workspace
-.vscode/
+config.bat
+node_modules
